@@ -1,10 +1,10 @@
 ## Pull-request flow
 
 - Fork it https://github.com/mordiford/kazari-op3-kernel/fork
-- Create your feature branch (git checkout -b kazari-v3.**yournewfeature**)
-    - recommend: `kazari-v(major verison).(your new feature)`
+- Create your feature branch (git checkout -b kazari-v4-**yournewfeature**)
+    - recommend: `kazari-v(major verison)-(your new feature)`
 - Commit your changes (git commit -am 'Add some feature')
-- Push to the branch (git push -u origin kazari-v3.**yournewfeature**)
+- Push to the branch (git push -u origin kazari-v4-**yournewfeature**)
 - [Create new Pull Request](https://github.com/mordiford/kazari-op3-kernel/pulls)
 
 ## Pull Requests
