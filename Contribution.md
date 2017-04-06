@@ -9,7 +9,7 @@
 
 ## Pull Requests
 
-- Set base branch to `kazari-v3`.
+- Set base branch to `kazari-v4`.
 - Write discription of your changes.
 - I'll build and test it on my OnePlus 3 (A3000).
 - Only English and Japanese are available on conversation.
